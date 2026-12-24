@@ -1,1 +1,2 @@
 Add up the cart
+Count the quantity
