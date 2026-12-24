@@ -1,0 +1,16 @@
+name: Versions
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      matrix:
+        node: ["22", "24"]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node }}
+      - run: node --version
